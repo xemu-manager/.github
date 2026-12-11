@@ -2,9 +2,9 @@
 
 # Xemu Manager
 
-**A game library manager and launcher for the xemu Original Xbox emulator.**
+**A game library and launcher for [xemu](https://xemu.app), the original Xbox emulator.**
 
-Cross-platform, with first-class support for Linux and the Steam Deck.
+[Website](https://xemu-manager.github.io) · [Source code](https://github.com/xemu-manager/xemu-manager) · [Roadmap](https://github.com/xemu-manager/xemu-manager/blob/main/ROADMAP.md)
 
 </div>
 
@@ -12,23 +12,27 @@ Cross-platform, with first-class support for Linux and the Steam Deck.
 
 ## Projects
 
-| Project | Description | Platforms | Status |
+| Project | Description | Platform | Status |
 |---|---|---|---|
-| [Xemu Manager](https://github.com/xemu-manager/xemu-manager) | Game library, one-click launch and guided first-time setup for [xemu](https://xemu.app) | Windows, Linux, Steam Deck, macOS | Early development |
+| [Xemu Manager](https://github.com/xemu-manager/xemu-manager) | Game library, one-click launch and per-game settings for xemu | Windows | Early development |
+| [Website](https://github.com/xemu-manager/xemu-manager.github.io) | Source of [xemu-manager.github.io](https://xemu-manager.github.io) | Web | Live |
 
-## What it aims to do
+## What it does
 
-- Scan folders for Xbox ISOs and show each game's title and box art
-- Launch any game in xemu without browsing for files
-- Guide the first-time setup (boot ROM, BIOS, hard disk image, EEPROM) using your own dumps
-- Per-game settings, xemu install and updates, Steam and Steam Deck integration
+- Keeps your Xbox games in one library, with box art, favorites and search
+- Starts any game in xemu with one click
+- Installs and updates xemu
+- Gives each game its own settings
+- Tracks how long you played
 
-Built with C# / .NET 10 and [Avalonia UI](https://avaloniaui.net).
+Linux, Steam Deck and macOS are on the [roadmap](https://github.com/xemu-manager/xemu-manager/blob/main/ROADMAP.md).
+
+Built with C#, .NET 10 and .NET MAUI.
 
 ---
 
 ## Legal
 
-Our projects never include or download copyrighted files (BIOS, boot ROM, firmware, games). Dump these from hardware you own.
+Our projects never include or download copyrighted Microsoft files (BIOS, boot ROM, firmware) or games. Dump these from hardware you own.
 
-Xemu Manager is an independent community project and is not affiliated with the xemu project.
+Xemu Manager is an independent community project and is not affiliated with the xemu project or Microsoft.
